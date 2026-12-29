@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Grey Boxing for Android</title>
+<meta name="description" content="Box in a packed arena or roam a big open countryside. Free download for Android phones.">
+<meta name="theme-color" content="#1c1410">
+<meta property="og:title" content="Grey Boxing for Android">
+<meta property="og:description" content="Box in a packed arena or roam a big open countryside.">
+<meta property="og:image" content="https://dtubugk-gif.github.io/grey-boxing/share.jpg">
+<link rel="icon" href="icon.png">
+<style>
+@font-face{font-family:Display;src:url(Display.woff2);font-display:swap}
+@font-face{font-family:Body;src:url(Body.woff2);font-weight:400;font-display:swap}
+@font-face{font-family:Body;src:url(Bold.woff2);font-weight:700;font-display:swap}
+:root{--wood:#1c1410;--plank:#2b1f18;--cream:#f4e3c1;--soft:#cdb997;--gold:#eab04f}
+*{box-sizing:border-box;min-width:0}
+html{color-scheme:dark}
+body{margin:0;background:var(--wood);color:var(--cream);font:17px/1.55 Body,system-ui,sans-serif;overflow-x:clip}
+img{display:block;width:100%;height:auto}
+h1,h2{font-family:Display,Impact,sans-serif;font-weight:400;line-height:1.02;margin:0}
+h2{font-size:clamp(28px,4vw,46px)}
+p{margin:0}
+.hero{position:relative}
+.hero img{height:min(72svh,43.3vw);object-fit:cover;object-position:50% 30%}
+.hero::after{content:"";position:absolute;inset:82% 0 0;background:linear-gradient(transparent,var(--wood))}
+.wrap{max-width:1180px;margin:auto;padding-inline:max(20px,4vw,env(safe-area-inset-left),env(safe-area-inset-right))}
+.top{position:relative;z-index:1;padding-top:26px;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,400px);gap:28px 56px;align-items:center}
+h1{font-size:clamp(34px,4.2vw,56px)}.top p{font-size:19px;color:var(--soft);max-width:44ch;margin-top:12px}
+.get{display:block;background:var(--gold);color:#1c1410;text-align:center;text-decoration:none;border-radius:12px;padding:19px 20px;font:700 22px/1.2 Body,system-ui,sans-serif;box-shadow:inset 0 -5px 0 #b87e26}
+.get:hover{background:#f5c169}.get:active{transform:translateY(2px);box-shadow:inset 0 -3px 0 #b87e26}
+a:focus-visible{outline:3px solid var(--cream);outline-offset:4px}
+.get+small{display:block;margin-top:12px;text-align:center;color:var(--soft);font-size:15px}
+.steps{list-style:none;counter-reset:s;margin:26px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px 40px}
+.steps li{counter-increment:s;display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 16px;align-items:start}
+.steps li::before{content:counter(s);font:50px/.9 Display,Impact,sans-serif;color:var(--gold)}
+section{padding-block:clamp(44px,6vw,80px) 0}
+.maps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 28px;margin-top:26px}
+figure{margin:0}figure img{border-radius:10px}
+figcaption{margin-top:12px;color:var(--soft)}figcaption b{color:var(--cream)}
+footer{margin-top:clamp(48px,7vw,90px);background:var(--plank);padding-block:26px;color:var(--soft);font-size:15px}
+@media(max-width:760px){
+ .hero img{height:80vw;max-height:62svh}
+ .top{grid-template-columns:minmax(0,1fr);padding-top:18px;gap:22px}
+ .steps,.maps{grid-template-columns:minmax(0,1fr)}
+}
+</style>
+</head>
+<body>
+<header class="hero"><img src="ring.webp" width="1600" height="693" alt="The grey boxer squares up to Tung Tung Tung Sahur in the ring, under a big Grey Boxing sign"></header>
+<main class="wrap">
+ <div class="top">
+  <div><h1>Grey Boxing for your phone</h1><p>Box in a packed arena, or roam the open countryside and find all three fighters.</p></div>
+  <div><a class="get" id="download" href="https://github.com/dtubugk-gif/grey-boxing/releases/latest/download/GreyBoxing.apk">Download for Android</a><small>330 MB, Android 10 or newer. Best on Wi-Fi.</small></div>
+ </div>
+ <section>
+  <h2>How to install it</h2>
+  <ol class="steps">
+   <li><span>Tap Download and wait until it finishes.</span></li>
+   <li><span>Open GreyBoxing.apk from your downloads. If your phone asks, allow your browser to install apps.</span></li>
+   <li><span>Tap Install, then open Grey Boxing and turn the phone sideways.</span></li>
+  </ol>
+ </section>
+ <section>
+  <h2>Two places to fight</h2>
+  <div class="maps">
+   <figure><img src="arena.webp" width="1170" height="540" loading="lazy" alt="The grey boxer trading punches with Concrete in the ring, in front of a full crowd"><figcaption><b>The arena.</b> Three rounds, a full crowd, and a dodge button.</figcaption></figure>
+   <figure><img src="village.webp" width="1560" height="720" loading="lazy" alt="The grey boxer walking into a village with stone and timber houses"><figcaption><b>The countryside.</b> Village, farm, windmill and ruin. No dodging here.</figcaption></figure>
+  </div>
+ </section>
+</main>
+<footer><div class="wrap">Grey Boxing 1.1.2 for Android</div></footer>
+</body>
+</html>
