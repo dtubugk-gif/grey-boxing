@@ -1,1 +1,6 @@
-{ "name": "Grey Boxing", "short_name": "Grey Boxing", "start_url": "./", "display": "fullscreen", "background_color": "#2a1c14", "theme_color": "#2a1c14", "icons": [{ "src": "icon.png", "sizes": "any", "type": "image/png" }] }
+{
+	"id": "./", "name": "Grey Boxing", "short_name": "Grey Boxing", "description": "Fight Tung Tung Tung Sahur, Concrete and Graphite in the ring, or find all three in the countryside.", "lang": "en", "dir": "ltr", "categories": ["games"],
+	"start_url": "./", "scope": "./", "display": "fullscreen", "display_override": ["fullscreen", "standalone"], "orientation": "any", "background_color": "#2a1c14", "theme_color": "#2a1c14",
+	"icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" }, { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }, { "src": "icon-mask.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }],
+	"screenshots": [{ "src": "shot-ring.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "A fight in the ring" }, { "src": "shot-ring-up.jpg", "sizes": "720x1280", "type": "image/jpeg", "form_factor": "narrow", "label": "A fight in the ring" }, { "src": "shot-country-up.jpg", "sizes": "720x1280", "type": "image/jpeg", "form_factor": "narrow", "label": "The countryside" }]
+}
