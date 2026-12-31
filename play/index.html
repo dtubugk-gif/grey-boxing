@@ -10,27 +10,28 @@
 <meta property="og:title" content="Grey Boxing"><meta property="og:description" content="A boxing game that opens straight from the link."><meta property="og:type" content="website"><meta property="og:image" content="https://dtubugk-gif.github.io/grey-boxing/play/share.jpg"><meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="icon-192.png"><link rel="apple-touch-icon" href="icon-apple.png"><link rel="manifest" href="app.webmanifest">
 <link rel="preload" href="Title.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=32d30662">
+<link rel="stylesheet" href="style.css?v=7aa52f4b">
 </head>
 <body>
 <canvas id="view" aria-label="The boxing ring"></canvas>
 <div id="pad"></div>
 <div id="marks"></div>
+<div id="tags"></div>
 <div id="hud" hidden>
-	<div class="side you"><b class="name"><span>You</span><i class="downs"></i></b><div class="bar"><i class="ghost"></i><i class="hp"></i></div></div>
+	<div class="side you"><b class="name"><span id="you">You</span><i class="downs"></i></b><div class="bar"><i class="ghost"></i><i class="hp"></i></div><div class="mates" id="mates-a"></div></div>
 	<div class="mid"><i class="won a"></i><i class="won b"></i><b id="clock">1:00</b><small id="round">Round 1 of 3</small></div>
-	<div class="side foe"><b class="name"><span id="foe"></span><i class="downs"></i></b><div class="bar"><i class="ghost"></i><i class="hp"></i></div></div>
+	<div class="side foe"><b class="name"><span id="foe"></span><i class="downs"></i></b><div class="bar"><i class="ghost"></i><i class="hp"></i></div><div class="mates" id="mates-b"></div></div>
 </div>
 <div id="count" hidden><b id="number"></b><p id="counttext"></p><div id="rise"><i></i></div></div>
 <div id="call" role="status"></div>
 <div id="bar" hidden></div>
 <button id="pause" class="btn dim" hidden>Pause</button>
 <section id="menu" hidden>
-	<div class="in"><h1>Pick an opponent</h1><div id="cards"></div><div class="row"><button class="btn" id="how">How to play</button><button class="btn" id="options">Options</button><button class="btn" id="install" hidden>Install</button></div></div>
+	<div class="in"><h1>Pick an opponent</h1><div id="cards"></div><div class="row"><button class="btn go" id="friends">Play with friends</button><button class="btn" id="how">How to play</button><button class="btn" id="options">Options</button><button class="btn" id="install" hidden>Install</button></div></div>
 </section>
 <section id="panel" hidden role="dialog" aria-modal="true" aria-labelledby="title"><div class="card"><h2 id="title"></h2><div id="body"></div><div class="row" id="choices"></div></div></section>
 <div id="cover"><h1>Grey Boxing</h1><p id="wait">Getting the ring ready</p><div class="blocks"><i></i><i></i><i></i></div><div id="done"><i></i></div></div>
-<script type="module" src="game.js?v=32d30662"></script>
+<script type="module" src="game.js?v=7aa52f4b"></script>
 <noscript>This game needs JavaScript.</noscript>
 </body>
 </html>
